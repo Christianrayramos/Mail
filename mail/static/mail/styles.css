@@ -1,0 +1,26 @@
+textarea {
+    min-height: 400px;
+}
+
+.emailbox {
+    border: 1px solid;
+    padding: 10px;
+    border-radius: 5px;
+    flex-wrap: wrap;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+    
+.emailbox:hover{
+    transform: scale(1.02);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    z-index: 2;
+}
+.rightDiv {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-shrink: 0;
+}
